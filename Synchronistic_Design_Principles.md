@@ -1,5 +1,7 @@
 # Synchronistic Design Principles
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-14](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-23](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## A human-centred framework for aligning brand, product and experience
 
 ## Purpose
@@ -95,7 +97,7 @@ An equivalent experience should provide a comparable:
 - demand on time and effort;
 - likelihood of success.
 
-An alternative is not necessarily equivalent. “You can call us instead” may make a task technically possible, but it is not comparable if the main route is private and available at any time while the telephone route has restricted hours, takes longer or requires someone to explain why they need help.
+An alternative can be compared without being equivalent. “You can call us instead” may make a task technically possible, but it may not offer equivalent outcomes if the main route is private and available at any time while the telephone route has restricted hours, takes longer or requires someone to explain why they need help. State the comparison dimensions, contexts, criteria and evidence before concluding equivalence.
 
 Reaching the same administrative endpoint does not prove equivalence of experience.
 
@@ -164,7 +166,7 @@ Specialist teams remain necessary. The aim is not to remove their distinct exper
 
 Task completion, technical conformance and satisfaction scores are useful. None tells the whole story.
 
-A person may complete a task while experiencing unnecessary effort, uncertainty or loss of independence. A product may meet defined technical requirements while failing to provide a comparable experience. A satisfaction score may record an answer without explaining where confidence was lost.
+A person may complete a task while experiencing unnecessary effort, uncertainty or loss of independence. A product may meet defined technical requirements while failing to provide an equivalent experience. A satisfaction score may record an answer without explaining where confidence was lost.
 
 Look for the points at which people:
 

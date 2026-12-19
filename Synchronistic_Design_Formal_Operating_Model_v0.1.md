@@ -1,5 +1,7 @@
 # Synchronistic Design Formal Operating Model
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-23](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md), [DT-24](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/roles-and-decision-rights/authority-and-responsibilities.md), [DT-25](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/organisational-adapters/design-governance-and-capability.md), [DT-28](https://github.com/Double-FW/Design_Thinking/blob/main/playbooks/process-design/process-and-journey.md), [DT-29](https://github.com/Double-FW/Design_Thinking/blob/main/templates/design-and-evidence-records.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## Version 0.1 — High-level draft
 
 ## 1. Purpose
@@ -51,14 +53,17 @@ flowchart TD
 
 ### Authority hierarchy
 
-Where sources conflict, the following hierarchy applies:
+Establish applicability, scope, effective edition, and any incorporation by a governing instrument before comparing authority. Under the agreed Terminology and Principles constitutional framework, precedence for applicable conflicting sources is:
 
-1. applicable law and regulation;
-2. formally adopted organisational policy and contractual obligations;
-3. decisions made by authorised and accountable people;
-4. approved organisational standards, controls and delivery frameworks;
-5. evidence and guidance held in the specialist repositories;
-6. interpretations, recommendations and generated outputs produced by an LLM.
+1. legislation;
+2. regulation;
+3. formal standards;
+4. organisational policy;
+5. governance frameworks;
+6. guidance;
+7. opinion.
+
+An accountable human’s actual delegated decision rights are a separate question from source precedence, and evidence/confidence do not determine authority. Retain independent applicable obligations, and preserve both conflicting positions, their evidence, rationale and decision route. See [the pinned constitutional governance framework](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/governance/REPOSITORY_GOVERNANCE.md).
 
 The model may reveal contradictions within this hierarchy. It does not silently resolve them. Material conflicts must be recorded and escalated to the appropriate accountable owner.
 
